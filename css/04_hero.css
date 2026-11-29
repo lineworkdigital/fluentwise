@@ -47,7 +47,7 @@
 
 .hero_img_gradient_filter {
     position: absolute;
-    width: 80%;
+    width: 50%;
     height: 624px;
     background: linear-gradient(to right, rgb(15, 3, 0, 0.8), rgb(15, 3, 0,0));
 }
