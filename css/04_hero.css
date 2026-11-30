@@ -6,6 +6,10 @@
     height: 624px;
  }
 
+ .container_hero button {
+    background-color: var(--color-white);
+    color: var(--color-black);
+ }
 
 .hero_text {
     width: 100%;
@@ -23,15 +27,15 @@
 
  .hero_text h1 {
     color: var(--color-white);
-    text-shadow: 1px 2px 4px rgba(0,0,0,0.3);
+    /* text-shadow: 1px 2px 4px rgba(0,0,0,0.3); */
   }
 
  .hero_text p {
     max-width: var(--size-15);
     margin-bottom: var(--size-9);
     align-self: start;
-    color: var(--color-white);
-    text-shadow: 1px 2px 4px rgba(0,0,0,0.3);
+    color: var(--color-primary-100);
+    /* text-shadow: 1px 2px 4px rgba(0,0,0,0.3); */
  }
 
 .hero_img {
@@ -47,9 +51,10 @@
 
 .hero_img_gradient_filter {
     position: absolute;
-    width: 50%;
+    width: 32%;
     height: 624px;
-    background: linear-gradient(to right, rgb(15, 3, 0, 0.8), rgb(15, 3, 0,0));
+    background-color: var(--color-primary-500);
+    /* background: linear-gradient(to right,var(--color-accent-100), var(--color-accent-100)); */
 }
 
 
