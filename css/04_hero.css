@@ -29,7 +29,7 @@
     max-width: var(--size-15);
     margin-bottom: var(--size-9);
     align-self: start;
-    color: var(--color-grey-light);
+    color: var(--color-light-grey);
     /* text-shadow: 1px 2px 4px rgba(0,0,0,0.3); */
  }
 
