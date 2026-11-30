@@ -46,10 +46,10 @@
 
 .hero_img_gradient_filter {
     position: absolute;
-    width: 35%;
+    width: 40%;
     height: 624px;
     background-color: var(--color-white);
-    opacity: 0.98;
+    opacity: 1;
     /* background: linear-gradient(to right,var(--color-accent-100), var(--color-accent-100)); */
 }
 
