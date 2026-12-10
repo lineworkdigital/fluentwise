@@ -50,7 +50,7 @@
     height: 624px;
     background-color: var(--color-white);
     opacity: 1;
-    /* background: linear-gradient(to right,var(--color-accent-100), var(--color-accent-100)); */
+    /* background: linear-gradient(to right,var(--color-primary-500), var(--color-primary-500)); */
 }
 
 

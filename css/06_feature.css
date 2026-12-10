@@ -3,13 +3,13 @@
     padding-bottom: var(--size-11);
     padding-left: var(--size-8);
     padding-right: var(--size-8);
-    background-color: var(--color-bg);
+    background-color: var(--color-white);
 }
 
 .feature_grid_1 {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 5%;
+    gap: 10%;
 }
 
 .feature_grid_2 {
@@ -52,11 +52,11 @@
 }
 
 .img_filter {
-  filter: brightness(110%);  
+  filter: brightness(90%);  
 }
 
 .top_margin_1 {
-    margin-top: var(--size-12);
+    margin-top: var(--size-14);
 }
 
 .top_margin_2 {
