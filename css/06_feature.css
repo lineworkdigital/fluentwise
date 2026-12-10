@@ -39,7 +39,7 @@
     height: auto; 
     object-fit: cover;
     border-radius: var(--border-radius-img);
-    margin-bottom: var(--size-8);
+    margin-bottom: var(--size-9);
  }
 
 .feature_main_container h2 {
@@ -65,6 +65,10 @@
 
 .top_margin_3 {
     margin-top: var(--size-10);
+}
+
+.feature_main_container h4 {
+    margin-bottom: var(--size-11);
 }
 
 

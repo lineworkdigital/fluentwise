@@ -24,7 +24,7 @@
 
     <link rel="stylesheet" href="css/01_constant.css">
     <link rel="stylesheet" href="css/02_global.css">
-    <link rel="stylesheet" href="css/03_top_bar.css">
+    <link rel="stylesheet" href="css/03_logo.css">
     <link rel="stylesheet" href="css/04_hero.css">
     <link rel="stylesheet" href="css/05_benefit.css">
     <link rel="stylesheet" href="css/06_feature.css">
@@ -33,82 +33,74 @@
 
 </head>
 <body>
-    <!-- TOP BAR //////////////////////////////////////////////////-->
-    <div class="container_top_bar">
-        <div class="logo">
-            <img src="img/logo.svg">
-            <p class="logo_bold_text">Fluentwise&nbsp</p>
-            <p>Spanish</p> 
-        </div>
-    </div>
     <!-- HERO //////////////////////////////////////////////////-->
-    <div class="container_hero">
-        <img class="hero_img" src="img/hero_desktop.webp">
-        <div class="hero_img_gradient_filter"></div>
+    <div class="container_hero_desktop">
         <div class="hero_text">
-            <h1 class="animate fade-1">Travel<br>with<br>confidence</h1>
-            <p class="animate fade-1">Learn Spanish and travel the world<br>with confidence.</p>
-            <button class="animate fade-2">Download for free</button>
+            <div class="logo">
+                <img src="img/logo.svg">
+                <p class="logo_bold_text">Fluentwise&nbsp</p>
+                <p>Spanish</p> 
+            </div>
+            <div class="hero_title">
+                <h1 class="animate fade-1">Travel<br>with<br>confidence</h1>
+                <p class="animate fade-1">Learn Spanish and travel the world<br>with confidence.</p>
+                <button class="animate fade-2">Download for free</button>
+            </div>
+            <div style="height: var(--size-7);"> </div>
         </div>
-        <img class="hero_img_mobile" src="img/hero_mobile.webp">
-          
+        <img class="hero_img" src="img/hero_desktop.webp">
+    </div>
+
+    <div class="container_hero_mobile">
+        <div class="hero_text">
+            <div class="logo">
+                <img src="img/logo.svg">
+                <p class="logo_bold_text">Fluentwise&nbsp</p>
+                <p>Spanish</p> 
+            </div>
+            <div class="hero_title">
+                <h1 class="animate fade-1">Travel<br>with<br>confidence</h1>
+                <p class="animate fade-1">Learn Spanish and travel the world<br>with confidence.</p>
+                <button class="animate fade-2">Download for free</button>
+            </div>
+        </div>
+        <img class="hero_img" src="img/hero_mobile.webp">
     </div>
     <!-- BENEFIT //////////////////////////////////////////////////-->
     <div class="container_benefit">
         <div style="align-items: center; align-self: center; align-content: center; text-align: center;">
-            <h3>Why learn Spanish?</h3>
+            <h4>Why learn Spanish?</h4>
         </div>
         <div class="swiper mySwiper animate from-down">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <img src="img/img_1.webp" alt="Spanish beach">
                     <div class="swiper-text">
-                        <h2>Explore the world</h2>
+                        <h3>Explore the world</h3>
                         <p>Spanish is spoken all over the world. Explore over 20 countries with ease. </p>    
                     </div>
                 </div>
                 <div class="swiper-slide">
                     <img src="img/img_2.webp" alt="Spanish beach">
                     <div class="swiper-text">
-                        <h2>Meet new people</h2>
+                        <h3>Meet new people</h3>
                         <p>Feeling isolated because you don't speak the local language? Learn Spanish and easily make new friends.</p>
                     </div>
                 </div>
-                <!-- <div class="swiper-slide">
-                    <img src="img/img_4.webp" alt="Spanish beach">
-                    <div class="swiper-text">
-                        <h2>Impress your </h2>
-                        <p>Imagine ordering your meal in Spanish. Watch as family & friends look at you with admiration and maybe a hint of envy.</p>
-                    </div>
-                </div> -->
                 <div class="swiper-slide">
                     <img src="img/img_3.webp" alt="Spanish beach">
                     <div class="swiper-text">
-                        <h2>Earn more money</h2>
+                        <h3>Earn more money</h3>
                         <p>Earn more and increase your chances of being promoted. And for entrepreneurs, learning Spanish opens doors to a growing and profitable market.</p>
                     </div>
                 </div>
                 <div class="swiper-slide">
                     <img src="img/img_5.webp" alt="Spanish beach">
                     <div class="swiper-text">
-                        <h2>Keep your brain healthy</h2>
+                        <h3>Keep your brain healthy</h3>
                         <p>Improve your memory, concentration and keep your brain healthy.</p>
                     </div>
                 </div>
-                <!-- <div class="swiper-slide">
-                    <img src="img/img_6.webp" alt="Spanish beach">
-                    <div class="swiper-text">
-                        <h2>Escape this summer</h2>
-                        <p>It's no secret that Spanish-speaking countries have amazing scenery. Escape this summer and enjoy endless sunshine.</p>
-                    </div> 
-                </div> -->
-                <!-- <div class="swiper-slide">
-                    <img src="img/img_7.webp" alt="Spanish culture">
-                    <div class="swiper-text">
-                        <h2>Experience a unique culture</h2>
-                        <p>Latin culture is one of a kind. From the music, dance, food and soap operas, there is so much to appreciate.</p>
-                    </div> 
-                </div> -->
             </div>
         </div>
         <div class="swiper-pagination animate from-down"></div>
@@ -116,18 +108,22 @@
     <!-- FEATURE //////////////////////////////////////////////////-->
     <div class="feature_main_container">
 
+        <div style="align-items: center; align-self: center; align-content: center; text-align: center;">
+            <h4>Why use Fluentwise?</h4>
+        </div>
+
         <div class="feature_grid_1">
             <div class="feature_container animate from-down">
                 <img src="img/grammar.webp" alt="">
                 <div class="feature_text_container">
-                    <h2>Master Spanish grammar</h2>
+                    <h3>Learn Spanish grammar</h3>
                     <p>In-depth grammar lessons to uncover the mysteries of Spanish grammar. </p>
                 </div>
             </div>
             <div class="feature_container top_margin_1 animate from-down">
                 <img src="img/story.webp" alt="">
                 <div class="feature_text_container">
-                    <h2>Learn from stories</h2>
+                    <h3>Listen to short stories</h3>
                     <p>Listening exercises to help you understand Spanish.</p>
                 </div>
             </div>
@@ -173,7 +169,7 @@
     <!-- CTA //////////////////////////////////////////////////-->
     <div class="container_cta">
         <p class="animate from-down">Start your journey now</p>
-        <h1 class="animate from-down"> 3 happy users worldwide</h1>
+        <h2 class="animate from-down"> 3 happy users worldwide</h2>
         <button class="animate from-down button_shadow">Download for free</button>
         <div class="footer"> <p style="margin-bottom: 0; font-size: smaller;"> &copy; 2026 Fluentwise Co. Ltd. All rights reserved.</p> </div>
     </div>

@@ -10,7 +10,7 @@
     padding-right: var(--size-6);
 }
 
-.container_cta h1 {
+.container_cta h2 {
     color: var(--color-white);
     margin-bottom: var(--size-10);
 }

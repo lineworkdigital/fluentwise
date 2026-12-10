@@ -47,27 +47,36 @@ body {
 
 h1 {
     font-family: "Nunito Sans", sans-serif;
-    font-size: 4.2rem;
+    font-size: 6rem;
     letter-spacing: 0.01em;
     font-weight: 700;
-    line-height: 5rem;
+    line-height: 6rem;
     margin-bottom: var(--size-8);
  }
 
 h2 {
     font-family: "Nunito Sans", sans-serif;
-    font-size: 2.5rem;
+    font-size: 3.4rem;
     letter-spacing: 0.0001rem;
-    line-height: 3.2rem;
+    line-height: 4rem;
     font-weight: 800;
     margin-bottom: var(--size-8);
 }
 
 h3 {
     font-family: "Nunito Sans", sans-serif;
+    font-size: 2.4rem;
+    letter-spacing: 0.04rem;
+    line-height: 2.4rem;
+    font-weight: 800;
+    margin-bottom: var(--size-7);
+}
+
+h4 {
+    font-family: "Nunito Sans", sans-serif;
     font-size: 1.5rem;
     letter-spacing: 0.04rem;
-    line-height: 2rem;
+    line-height: 2.4rem;
     font-weight: 800;
     margin-bottom: var(--size-7);
 }
@@ -219,15 +228,10 @@ video {
 @media (max-width: 768px) {
 
    h1 {
-    font-size: 4rem;
-    letter-spacing: 0.0001rem;
-    font-weight: 600;
-     
-}
-
-    h2 {
-        font-size: 2.2rem;
-        margin-bottom: var(--size-8);
+    font-size: 5rem;
+    line-height: 5rem;
     }
+
+     
 
 }
