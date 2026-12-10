@@ -4,14 +4,14 @@
     align-items: center;
     align-content: center;
     text-align: center;
-    padding-top: var(--size-12);
+    padding-top: var(--size-13);
     padding-bottom: 0;
     padding-left: var(--size-6);
     padding-right: var(--size-6);
 }
 
-.container_cta h2 {
-    color: var(--color-white);
+.container_cta h1 {
+    color: var(--color-primary-900);
     margin-bottom: var(--size-10);
 }
 
@@ -23,7 +23,7 @@
 .container_cta button {
     background-color: var(--color-white);
     color: var(--color-black);
-    margin-bottom: var(--size-12);
+    margin-bottom: var(--size-13);
 }
 
 .button_shadow {

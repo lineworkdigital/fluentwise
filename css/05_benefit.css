@@ -1,13 +1,13 @@
 .container_benefit {
-    padding-top: var(--size-11);
-    padding-bottom: var(--size-11);
+    padding-top: var(--size-12);
+    padding-bottom: var(--size-12);
     padding-left: var(--size-8);
     padding-right: var(--size-8);
     text-align: start;
     align-items: start;
     align-self: start;
     align-content: start;
-    background-color: var(--color-bg);
+    background-color: var(--color-white);
 }
 
 .container_benefit h3 {
