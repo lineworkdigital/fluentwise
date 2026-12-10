@@ -11,12 +11,12 @@
 }
 
 .container_cta h1 {
-    color: var(--color-primary-900);
+    color: var(--color-white);
     margin-bottom: var(--size-10);
 }
 
 .container_cta p {
-    color: var(--color-white);
+    color: var(--color-primary-100);
     margin-bottom: var(--size-8);
 }
 
