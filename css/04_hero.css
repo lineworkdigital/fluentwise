@@ -61,10 +61,12 @@
     .container_hero_mobile {
         display: flex;
         flex-direction: column;
-        padding-left: 0;
-        padding-right: 0;
-        height: auto;
         background-color: var(--color-white);
+    }
+
+    .hero_text {
+        padding-left: var(--size-5);
+        padding-right: var(--size-5);
     }
     
     /* .hero_text {

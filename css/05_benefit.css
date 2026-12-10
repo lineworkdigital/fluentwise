@@ -78,8 +78,8 @@
         align-content: start;
         padding-top: var(--size-12);
         padding-bottom: var(--size-10);
-        padding-left: var(--size-5);
-        padding-right: var(--size-5);
+        padding-left: var(--size-6);
+        padding-right: var(--size-6);
     }
 
     .swiper {
